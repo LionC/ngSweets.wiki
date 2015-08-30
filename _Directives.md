@@ -1,1 +1,2 @@
-[focus](//github.com/LionC/wiki/focus)
+#Directives
+* [focus](//github.com/LionC/wiki/focus)
