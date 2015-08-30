@@ -14,6 +14,8 @@ To conditionally focus and element, attach `focus` with an [angular-expression](
 
 <ul>
     <li>Foobar</li>
-    <li focus="someFunction()">I will be focussed when someFunction() evaluates to true</li>
+    <li focus="someFunction()">
+        I will be focussed when someFunction() evaluates to true
+    </li>
 </ul>
 ```
