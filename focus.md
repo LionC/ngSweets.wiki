@@ -1,4 +1,4 @@
-The `focus` directive is an attribute-directive that conditionally or unconditionally focusses the element.
+The `focus` directive is an attribute-directive that conditionally or unconditionally focusses the element it is attached to.
 
 To focus an element as though as it is loaded just attach `focus`:
 ```html
