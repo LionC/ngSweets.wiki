@@ -9,7 +9,7 @@ To conditionally focus an element, attach `focus` with an [angular-expression](h
 ```html
 <!-- Those will be focussed when the given focus expression becomes true -->
 <div focus="someString.length > 5">
-    I will be focussed when someString becomes at 5 characters long
+    I will be focussed when someString becomes more than 4 characters long
 </div>
 
 <ul>
