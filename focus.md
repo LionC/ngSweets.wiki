@@ -8,7 +8,7 @@ To focus an element as though as it is loaded just attach `focus`:
 To conditionally focus an element, attach `focus` with an [angular-expression](https://docs.angularjs.org/guide/expression) as its value:
 ```html
 <!-- Those will be focussed when the given focus expression becomes true -->
-<div focus="someString.length > 5">
+<div focus="someString.length > 4">
     I will be focussed when someString becomes more than 4 characters long
 </div>
 
